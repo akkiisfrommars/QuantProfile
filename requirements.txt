@@ -1,0 +1,8 @@
+numpy
+snap-engine
+protobuf
+sys
+tensorflow
+matplotlib
+onnx
+onnxruntime
